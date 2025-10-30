@@ -3,8 +3,9 @@
   "version": "1.0.0",
   "description": "Selenium WebDriver tests using Mocha and Mochawesome reports for SauceDemo site",
   "scripts": {
-    "test": "mocha tests/sesi9.js --reporter mochawesome --recursive --timeout 60000"
-  },
+  "test": "mocha tests/*.js --reporter mochawesome --recursive --timeout 60000"
+}
+,
   "dependencies": {
     "selenium-webdriver": "^4.17.0"
   },
